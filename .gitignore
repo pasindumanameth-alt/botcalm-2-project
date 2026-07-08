@@ -1,0 +1,7 @@
+.idea/
+*.exe
+*.log
+*.tmp
+chain.json
+toychain.exe
+.DS_Store
